@@ -2573,7 +2573,7 @@ g=b[1],j=(k-g[1])/m,b=b[2],f=g[3]?gt(j,dN):j,f=g[2]?1.-f:f;a:{f=iV+f*(e-230|0);v
 l=20.;if(g[3]&&dN<j){l+=(j-dN)*2.*(a-24|0);break a}}i(h,g[4]);c.beginPath();c.arc(f,l,4,0,6.3);c.fill()}}if(dq[1]){dq[1]=0;h=bl("wirelog");if(dn(h))h.textContent=T(bz(bs,by(fp[1])))}}}var
 y=d(d(n,"location"),"search"),h4=new(d(n,"URLSearchParams"))(y),h5=hQ(d(n,"tiny_machine"));function
 cM(a){if(h5){a=hQ(d(h5[1],a));a=a?a[1]:aN;a=a==aN?aN:B(a);return dm(a)}a=h4.get(T(a));a=a==aN?aN:B(a);return dm(a)}var
-y=cM("image"),mP=[0,"tiny/TinyMachine/web/jit/TinyMachineJitJs.ml",215,17],hS=[0,0],hV=[0,0];function
+y=cM("image"),mP=[0,"tiny/TinyMachine/jit/js/TinyMachineJitJs.ml",215,17],hS=[0,0],hV=[0,0];function
 mQ(a,b){var
 l=a[3];if(!l)return aN;var
 y=l[1];a:{b:{c:{l=0;var
